@@ -14,7 +14,7 @@ spring:
         dialect: org.hibernate.dialect.PostgreSQLDialect
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/job_portal_company_db
+    url: jdbc:postgresql://localhost:5433/job_portal_company_db
     username: postgres
     password: password
     driver-class-name: org.postgresql.Driver
